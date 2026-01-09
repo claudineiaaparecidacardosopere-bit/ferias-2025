@@ -1,0 +1,120 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #fff;
+    color: #333;
+}
+
+header {
+    background-color: #c62828;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    color: white;
+    margin-bottom: 15px;
+    font-size: 40px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-size: 22px;
+    padding: 10px 20px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: white;
+    color: #c62828;
+}
+
+main {
+    padding: 40px;
+    text-align: center;
+}
+
+.titulo-pagina {
+    font-size: 32px;
+    color: #c62828;
+    margin-bottom: 30px;
+}
+
+.imagem-principal {
+    width: 70%;
+    max-width: 700px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+.frase {
+    font-size: 20px;
+    margin-top: 15px;
+}
+
+/* GALERIA */
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.galeria figure {
+    transition: transform 0.3s;
+}
+
+.galeria img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.galeria figure:hover {
+    transform: scale(1.05);
+}
+
+figcaption {
+    margin-top: 8px;
+    font-weight: bold;
+}
+
+/* INTERATIVO */
+.interativo details {
+    background-color: #f8d7da;
+    padding: 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    width: 60%;
+    margin: auto;
+}
+
+.interativo summary {
+    font-size: 22px;
+    color: #c62828;
+}
+
+.interativo p {
+    margin-top: 15px;
+    font-size: 18px;
+}
+
+/* RODAPÉ */
+footer {
+    background-color: #c62828;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
